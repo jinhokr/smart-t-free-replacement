@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sl_background">#0B0F14</color>
+    <color name="sl_surface">#161D26</color>
+    <color name="sl_surface_subtle">#1F2937</color>
+    <color name="sl_text_primary">#F3F4F6</color>
+    <color name="sl_text_secondary">#9CA3AF</color>
+    <color name="sl_accent">#FBBF24</color>
+    <color name="sl_accent_tint">#FBBF24</color>
+    <color name="sl_accent_bg">#3B290B</color>
+    <color name="sl_on_accent">#111827</color>
+    <color name="sl_ok">#4ADE80</color>
+    <color name="sl_ok_bg">#123821</color>
+    <color name="sl_warn">#FBBF24</color>
+    <color name="sl_warn_bg">#3B290B</color>
+    <color name="sl_err">#F87171</color>
+    <color name="sl_err_bg">#3D1618</color>
+    <color name="sl_neutral">#D1D5DB</color>
+    <color name="sl_neutral_bg">#27313F</color>
+</resources>

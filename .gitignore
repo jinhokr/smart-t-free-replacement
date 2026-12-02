@@ -1,0 +1,30 @@
+# Private / local configuration & signing secrets
+**/local.properties
+/keystore/
+*.jks
+*.keystore
+
+# Legacy decompiled APKs, local patches, raw logs & binaries (anchored to repo root)
+/Car/
+/User/
+/build_apk/
+/packet_logs/
+/prototype/
+/dist/
+*.apk
+*.aab
+*.idsig
+*.log
+
+# Gradle / Android build artifacts
+**/.gradle/
+**/build/
+.idea/
+*.iml
+captures/
+
+# Python / OS artifacts
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
